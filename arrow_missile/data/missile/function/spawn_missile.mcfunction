@@ -1,0 +1,1 @@
+summon arrow ~ ~5 ~ {NoGravity:1b,Motion:[0.0,2.0,0.0],Tags:["missile"]}
