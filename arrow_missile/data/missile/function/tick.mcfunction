@@ -31,12 +31,12 @@ execute as @e[type=arrow,tag=missile,nbt=!{inGround:1b}] run scoreboard players 
 
 execute as @e[type=arrow,tag=missile,nbt=!{inGround:1b}] run scoreboard players operation @s distance_y_tmp = @s target_pos_y
 execute as @e[type=arrow,tag=missile,nbt=!{inGround:1b}] run scoreboard players operation @s distance_y_tmp -= @s missile_pos_y
-execute as @e[type=arrow,tag=missile,nbt=!{inGround:1b}] run scoreboard players operation @s distance_x_tmp /= constant thousand
+execute as @e[type=arrow,tag=missile,nbt=!{inGround:1b}] run scoreboard players operation @s distance_y_tmp /= constant thousand
 execute as @e[type=arrow,tag=missile,nbt=!{inGround:1b}] run scoreboard players operation @s distance_y_tmp *= @s distance_y_tmp
 
 execute as @e[type=arrow,tag=missile,nbt=!{inGround:1b}] run scoreboard players operation @s distance_z_tmp = @s target_pos_z
 execute as @e[type=arrow,tag=missile,nbt=!{inGround:1b}] run scoreboard players operation @s distance_z_tmp -= @s missile_pos_z
-execute as @e[type=arrow,tag=missile,nbt=!{inGround:1b}] run scoreboard players operation @s distance_x_tmp /= constant thousand
+execute as @e[type=arrow,tag=missile,nbt=!{inGround:1b}] run scoreboard players operation @s distance_z_tmp /= constant thousand
 execute as @e[type=arrow,tag=missile,nbt=!{inGround:1b}] run scoreboard players operation @s distance_z_tmp *= @s distance_z_tmp
 
 # Add squares
