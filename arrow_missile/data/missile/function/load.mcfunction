@@ -1,67 +1,90 @@
-# Create arrow position
-scoreboard objectives add ax dummy
-scoreboard objectives add ay dummy
-scoreboard objectives add az dummy
+# SQUARE ROOT
+scoreboard objectives add nnmath_sqrt_in dummy
+scoreboard objectives add nnmath_sqrt_out dummy
+scoreboard objectives add nnmath_sqrt_tmp dummy
+
+
+
+# Create missile position
+scoreboard objectives add missile_pos_x dummy
+scoreboard objectives add missile_pos_y dummy
+scoreboard objectives add missile_pos_z dummy
+
+# Create missile motion
+scoreboard objectives add missile_vel_x dummy
+scoreboard objectives add missile_vel_y dummy
+scoreboard objectives add missile_vel_z dummy
+
+# Create missile projection
+scoreboard objectives add missile_proj_x dummy
+scoreboard objectives add missile_proj_y dummy
+scoreboard objectives add missile_proj_z dummy
+
+
 
 # Create target position
-scoreboard objectives add tx dummy
-scoreboard objectives add ty dummy
-scoreboard objectives add tz dummy
+scoreboard objectives add target_pos_x dummy
+scoreboard objectives add target_pos_y dummy
+scoreboard objectives add target_pos_z dummy
 
 # Create target motion
-scoreboard objectives add tmx dummy
-scoreboard objectives add tmy dummy
-scoreboard objectives add tmz dummy
+scoreboard objectives add target_vel_x dummy
+scoreboard objectives add target_vel_y dummy
+scoreboard objectives add target_vel_z dummy
 
-# Create target projected position
-scoreboard objectives add tpx dummy
-scoreboard objectives add tpy dummy
-scoreboard objectives add tpz dummy
+# Create target projection
+scoreboard objectives add target_proj_x dummy
+scoreboard objectives add target_proj_y dummy
+scoreboard objectives add target_proj_z dummy
 
-# Create target distance
-scoreboard objectives add tdx dummy
-scoreboard objectives add tdy dummy
-scoreboard objectives add tdz dummy
-scoreboard objectives add distance_to_target dummy
 
-# Create relative position
-scoreboard objectives add rx dummy
-scoreboard objectives add ry dummy
-scoreboard objectives add rz dummy
+# Distance
+scoreboard objectives add distance_x_tmp dummy
+scoreboard objectives add distance_y_tmp dummy
+scoreboard objectives add distance_z_tmp dummy
+scoreboard objectives add distance dummy
 
-# Create current motion
-scoreboard objectives add mx dummy
-scoreboard objectives add my dummy
-scoreboard objectives add mz dummy
-
-# Create current motion copy
-scoreboard objectives add mxs dummy
-scoreboard objectives add mys dummy
-scoreboard objectives add mzs dummy
-
-# Create total speed
+# Speed
+scoreboard objectives add speed_x_tmp dummy
+scoreboard objectives add speed_y_tmp dummy
+scoreboard objectives add speed_z_tmp dummy
 scoreboard objectives add speed dummy
 
-# Create projected motion
-scoreboard objectives add px dummy
-scoreboard objectives add py dummy
-scoreboard objectives add pz dummy
+# Projection multipler
+scoreboard objectives add projection_coef dummy
 
-# Create control motion
-scoreboard objectives add cx dummy
-scoreboard objectives add cy dummy
-scoreboard objectives add cz dummy
 
-# Create fuse
+# Create Goal Relative Position
+scoreboard objectives add rel_x dummy
+scoreboard objectives add rel_y dummy
+scoreboard objectives add rel_z dummy
+
+
+# game
 scoreboard objectives add fuse dummy
-scoreboard objectives add fuse_rate dummy
-scoreboard objectives add speed_up_numerator dummy
-scoreboard objectives add speed_up_denominator dummy
+
+
+# Constants
+scoreboard objectives add 2 dummy
 scoreboard objectives add distance_divisor dummy
+scoreboard objectives add max_accel_postive dummy
+scoreboard objectives add max_accel_negative dummy
 scoreboard objectives add negate dummy
-scoreboard players set constants fuse_rate 1
-scoreboard players set constants speed_up_numerator 3
-scoreboard players set constants speed_up_denominator 2
-scoreboard players set constants distance_divisor 16000
-scoreboard players set constants negate -1
+scoreboard objectives add fuse_rate dummy
+scoreboard objectives add thousand dummy
+scoreboard players set constant fuse_rate 1
+scoreboard players set constant 2 2
+scoreboard players set constant distance_divisor 2000
+scoreboard players set constant max_accel_postive 80
+scoreboard players set constant negate -1
+scoreboard players set constant thousand 1000
+scoreboard players operation constant max_accel_negative = constant max_accel_postive
+scoreboard players operation constant max_accel_negative *= constant negate
+
+
+
+
+
+
+
 
