@@ -72,12 +72,14 @@ scoreboard objectives add max_accel_negative dummy
 scoreboard objectives add negate dummy
 scoreboard objectives add fuse_rate dummy
 scoreboard objectives add thousand dummy
+scoreboard objectives add ten dummy
 scoreboard players set constant fuse_rate 1
 scoreboard players set constant 2 2
 scoreboard players set constant distance_divisor 2000
 scoreboard players set constant max_accel_postive 80
 scoreboard players set constant negate -1
 scoreboard players set constant thousand 1000
+scoreboard players set constant ten 10
 scoreboard players operation constant max_accel_negative = constant max_accel_postive
 scoreboard players operation constant max_accel_negative *= constant negate
 
